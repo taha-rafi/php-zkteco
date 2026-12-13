@@ -12,6 +12,8 @@
 
 A next-generation, standalone **Pure Native PHP 8.x & Laravel** communication, Direct Hardware Attendance Writer, Cloud POST Sync, ADMS Push Server, and Real-Time Webhook library for **ZKTeco Biometric Time & Attendance Devices** (TX628, iClock, K-Series, uFace, SpeedFace, MB-Series, ZMM-Series).
 
+**Community recognition:** Appeared in [Laravel News Community Links’ 7-day Most Read list](https://laravel-news.com/links) on 13 December 2026.
+
 Unlike legacy PHP ZKTeco packages that only support unreliable **UDP** polling and only `GET` raw arrays, **php-zkteco v2.1** introduces:
 1. **Direct Hardware Attendance Writing (`CMD_SET_DATA = 3001`)**: The **first and only** ZKTeco library capable of writing attendance punches (`Check-In` / `Check-Out`) **directly into the physical ZKTeco machine's internal `ATT_LOG` memory** (`ZKDB.db`), plus selective attendance deletion by time range (`CMD_TIME_ATTLOG_DELE = 10005`).
 2. **Dual-Protocol Socket Engine (`auto`, `tcp`, `udp`)**: Full native ZKTeco **TCP framing (`\x50\x50\x82\x7d`)** with automatic fallback to **UDP**, eliminating dropped packets over WAN/VPN/Cloud links.
